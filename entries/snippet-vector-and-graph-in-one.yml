@@ -1,7 +1,6 @@
 title: Vector search and graph traversal in one query
 url: https://studio.surrealdb.com/local/connections/sandbox/main/main#notebooks/surreal-start-welcome
-description: |
-  In SurrealDB a graph traversal is just another field in the `SELECT`. The KNN search picks the memories, and the arrows follow the edges from each one, in one query and one round trip.
+description: In SurrealDB a graph traversal is just another field in the `SELECT`. The KNN search picks the memories, and the arrows follow the edges from each one, in one query and one round trip.
 snippet: |
   LET $question = [0.20, 0.00, 0.95, 0.05];
 
