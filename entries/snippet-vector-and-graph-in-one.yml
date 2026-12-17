@@ -21,4 +21,4 @@ format: Source code
 topics:
   - AI
 languages:
-  - Python
+  - SurrealQL
