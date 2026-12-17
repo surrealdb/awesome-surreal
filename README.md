@@ -169,6 +169,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 - [Company brain](https://surrealdb.com/explore/company-brain) - A company knowledge base on SurrealDB and Agent Memory that agents and people query together.
 - [Credit downgrade exposure alerts](https://surrealdb.com/explore/use-case-credit-downgrade) - An agent traces exposure through the graph when a counterparty is downgraded.
 - [Financial services ontology](https://surrealdb.com/explore/financial-services-ontology) - Eight source systems mapped into one graph.
+- [Token reduction calculator](https://surrealdb.com/explore/token-reduction-calculator) - Agents without shared context pay for it on every turn. See what it costs your workload.
 - [What is agent memory?](https://surrealdb.com/explore/what-is-agent-memory) - The six kinds of agent memory, what each stores, and how they connect.
 
 ## Projects built on SurrealDB

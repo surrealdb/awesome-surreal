@@ -1,0 +1,13 @@
+title: Token reduction calculator
+url: https://surrealdb.com/explore/token-reduction-calculator
+description: Agents without shared context pay for it on every turn. See what it costs your workload.
+section: interactive-demos
+author:
+  name: Martin Schaer
+  role: AI engineer
+  avatar: martin-schaer
+date: 2026-12-17
+stage: Explore
+format: Interactive demo
+topics:
+  - AI
