@@ -68,6 +68,8 @@ export const entrySchema = z
 		languages: z.array(z.enum(languages)).optional(),
 		/** A short, tested version of the entry in the SurrealDB cookbook. */
 		recipe: link.optional(),
+		/** A code snippet for the docs site's entry search. Not rendered in the README. */
+		snippet: z.string().optional(),
 		/** Further links shown after the description, such as documentation. */
 		links: z.array(link).optional(),
 		/** A row of the official SDK table. */

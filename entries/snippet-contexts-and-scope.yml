@@ -1,0 +1,27 @@
+title: Scope isolation with SurrealDB Agent Memory
+url: https://surrealdb.com/docs/agent-memory/learn/mental-model/contexts-and-scope
+description: SurrealDB Agent Memory lets separate teams share one Context without seeing each other's memory. A scope tags each memory with paths such as org, team or project, and a lens filters what recall returns to the scopes you choose.
+snippet: |
+  -- Scope isolation (one context, two teams)
+
+  engineering.remember (
+    "Rollback plan: pin payments to v2.4 if lag exceeds 2s.",
+    scopes=["team/eng"]
+  )
+
+  sales.remember(
+    "Acme renewal: offer 18% if deal set before Friday.",
+    scopes=["team/sales"]
+  )
+
+  # Returns nothing from "team/sales" scope
+  engineering.recall("Acme discount", lens ["team/eng"])
+section: tutorials-and-articles
+author: surrealdb
+date: 2026-11-16
+stage: Learn
+format: Documentation
+topics:
+  - AI
+languages:
+  - TypeScript
