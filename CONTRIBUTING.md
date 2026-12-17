@@ -46,6 +46,7 @@ languages:
 | `format`      | Yes      | `Source code`, `Video`, `Article`, `Documentation`, `Interactive demo`, or `Presentation`.                                  |
 | `topics`      | No       | Any of `AI`, `Cloud`, `Data management`, `Financial services`, and `Security`.                                               |
 | `languages`   | No       | Any of `Python`, `Rust`, `TypeScript`, `Go`, `Java`, `PHP`, and `SurrealQL`.                                                 |
+| `snippet`     | No       | A code snippet for the docs site's entry search. It is not shown in the README.                                             |
 
 `stage`, `format`, `topics`, and `languages` are the filters on [SurrealDB Labs](https://surrealdb.com/docs/labs). To suggest a new value, open an issue.
 
