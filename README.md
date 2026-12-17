@@ -202,6 +202,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 - [Setting up an invite system](https://mord-blog.vercel.app/articles/surrealdb-invitation-system) - Invitation codes with record access. By Mordechai Hadad. **Recipe:** [Invitation sign-in](https://surrealdb.com/docs/explore/tutorials/cookbook/invitation-sign-in).
 - [Simple API with Gin and SurrealDB](https://atoo.hashnode.dev/simple-api-with-gingonic-and-surrealdb) - REST API in Go. By Atharva Deshpande. **Recipe:** [An HTTP API in the database](https://surrealdb.com/docs/explore/tutorials/cookbook/http-api-in-the-database).
 - [Use Authorizer as the authentication provider for SurrealDB](https://blog.authorizer.dev/use-authorizer-as-the-authentication-provider-for-surrealdb) - Sign users in with a self-hosted Authorizer and query SurrealDB directly with their token, with per-user and role-based table permissions. By Lakhan Samani.
+- [Vector search and graph traversal in one query](https://studio.surrealdb.com/local/connections/sandbox/main/main#notebooks/surreal-start-welcome) - In SurrealDB a graph traversal is just another field in the `SELECT`. The KNN search picks the memories, and the arrows follow the edges from each one, in one query and one round trip.
 
 ### Videos
 
