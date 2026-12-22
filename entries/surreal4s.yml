@@ -1,0 +1,10 @@
+title: surreal4s
+url: https://github.com/Sendline-now/surreal4s
+description: Scala 3 client over the CBOR WebSocket protocol, with compiler-checked graph queries, live queries and transactions.
+section: community-client-libraries
+author:
+  name: Alexandr Oshlakov
+  github: shadowsmind
+date: 2026-12-22
+stage: Build
+format: Source code
