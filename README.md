@@ -116,6 +116,7 @@ Built something with SurrealDB? [Add it to the list](CONTRIBUTING.md).
 ## Community client libraries
 
 - [java-surrealrpc](https://git.gay/buj/java-surrealrpc) - Small alternative Java client.
+- [surreal4s](https://github.com/Sendline-now/surreal4s) - Scala 3 client over the CBOR WebSocket protocol, with compiler-checked graph queries, live queries and transactions.
 - [surrealdb-flutter](https://github.com/duhanbalci/surrealdb_flutter) - Client for Dart and Flutter.
 - [surrealist](https://github.com/kotolex/surrealist) - Synchronous Python client over HTTP and WebSocket, with live queries and change feeds.
 
